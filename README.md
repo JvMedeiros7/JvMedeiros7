@@ -6,7 +6,7 @@ Sou um desenvolvedor focado na criação de sistemas web completos, atualmente c
 
 * 🔭 Em desenvolvimento: Construindo em equipe o Projeto Ponte Cultural, uma plataforma web de marketplace para conectar produtores culturais a empresas patrocinadoras.
 * 🌱 Aprendendo: Aprofundando os estudos em Node.js, React, Express, Prisma, SQLite e PostgreSQL. Recentemente, comecei a aprender C também.
-* 🏆 Conquista recente: 2º lugar no DemoDay da Residência Tecnológica do Porto Digital (2026), entre 60 equipes.
+* 🏆 Conquista recente: 2º lugar no DemoDay da Residência Tecnológica do Porto Digital (2026), entre 60 equipes e 1° Lugar voto geral "Melhor jogo" IARA no Tecnight do Cesar School.
 * ⚙️ Especialidades: Integração de APIs, engenharia de dados, automações em Python (RPA) e estruturação de banco de dados.
 * ⚡ O que me destaca: Uno a lógica de programação com a visão de compliance. Consigo traduzir processos burocráticos e contratos complexos diretamente para o código, garantindo eficiência e segurança no tratamento de dados sensíveis no back-end.
 
